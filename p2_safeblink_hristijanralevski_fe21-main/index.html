@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./starter-files/styles/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!-- SWIPER LIBRARY -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+    <title>SAFEBLINK</title>
+  </head>
+  <body>
+    <!-- ====== HEADER ======  -->
+    <header>
+      <nav id="navbar">
+        <a href="#index" class="nav-logo">
+          <img src="./starter-files/images/logo.png" alt="logo" />
+        </a>
+
+        <div id="nav-menu">
+          <ul class="nav-links">
+            <li class="nav-item">
+              <a href="#informirajSe" class="nav-link">Информирај се</a>
+            </li>
+            <li class="nav-item">
+              <a href="#diskusii" class="nav-link">Дискусии</a>
+            </li>
+            <li class="nav-item">
+              <a href="#kontakt" class="nav-link">Контакт</a>
+            </li>
+            <li class="nav-item">
+              <a href="#userProfil" class="nav-link hide">Профил</a>
+            </li>
+
+            <button id="loginOut" class="hide">Одјави се</button>
+          </ul>
+
+          <div id="navSearch">
+            <a href="#loginPage" class="logIn">
+              <i class="fa-solid fa-user"></i>најави се
+            </a>
+            <div class="userLogImage hide">
+              <!-- USER LOGIN IMAGE -->
+            </div>
+            <div class="languages">
+              <span class="span-mk">MK</span><span class="span-al">AL</span>
+            </div>
+
+            <span class="search">
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </span>
+          </div>
+        </div>
+
+        <!-- ===== HAMBURGER MENU ===== -->
+        <div id="hamburger" aria-label="Toggle navigation">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </div>
+      </nav>
+    </header>
+
+    <!-- ===== ALL CONTENT ON HOMEPAGE ====== -->
+    <section id="index">
+      <!-- ===== IMAGE CONTAINER ===== -->
+      <div id="intro-container">
+        <video autoplay>
+          <source
+            src="/starter-files/images/video/video.mp4"
+            type="video/mp4"
+          />
+        </video>
+      </div>
+
+      <!-- ===== INFORMATION CONTAINER ===== -->
+      <div id="info">
+        <div class="container" id="informationContainer">
+          <div id="infoHeader">
+            <h1>Информирај се и заштити се</h1>
+          </div>
+          <div id="card-container">
+            <div id="card-home">
+              <div class="card-inner">
+                <div class="cardTitle">
+                  <div class="title"><h3>Научи сè што треба да знаеш</h3></div>
+                  <div class="titleImage">
+                    <img src="./starter-files/images/Vector (1).png" alt="" />
+                  </div>
+                </div>
+                <div class="cardDescription">
+                  <p>
+                    Lorem Ipsum is simply dummy text of the printing and
+                    typesetting industry. Lorem Ipsum has been the industry's
+                    standard dummy text ever since the 1500s, when an unknown
+                    printer took a galley of type and scrambled it to make a
+                    type specimen book.
+                  </p>
+                </div>
+                <button class="doznajBtn">Дознај повеќе</button>
+              </div>
+            </div>
+            <div id="card-home">
+              <div class="card-inner">
+                <div class="cardTitle">
+                  <div class="title"><h3>Вклучи се во дискусија</h3></div>
+                  <div class="titleImage">
+                    <img src="./starter-files/images/Vector (2).png" alt="" />
+                  </div>
+                </div>
+                <div class="cardDescription">
+                  <p>
+                    Lorem Ipsum is simply dummy text of the printing and
+                    typesetting industry. Lorem Ipsum has been the industry's
+                    standard dummy text ever since the 1500s, when an unknown
+                    printer took a galley of type and scrambled it to make a
+                    type specimen book.
+                  </p>
+                </div>
+                <button class="doznajBtn">Дознај повеќе</button>
+              </div>
+            </div>
+            <div id="card-home">
+              <div class="card-inner">
+                <div class="cardTitle">
+                  <div class="title"><h3>Следи го својот напредок</h3></div>
+                  <div class="titleImage">
+                    <img src="./starter-files/images/Vector (3).png" alt="" />
+                  </div>
+                </div>
+                <div class="cardDescription">
+                  <p>
+                    Lorem Ipsum is simply dummy text of the printing and
+                    typesetting industry. Lorem Ipsum has been the industry's
+                    standard dummy text ever since the 1500s, when an unknown
+                    printer took a galley of type and scrambled it to make a
+                    type specimen book.
+                  </p>
+                </div>
+                <button class="doznajBtn">Дознај повеќе</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== SPA SECTION ====== -->
+
+    <!-- ====== INFORMIRAJ SE PAGE ====== -->
+    <section id="informirajSe">
+      <div class="informirajSeContainer">
+        <h1>Сè што треба да знаеш</h1>
+        <div class="informirajSE-inner">
+          <div class="izbori">
+            <h2 class="tab">Видеа</h2>
+            <h2 class="tab">Упатства</h2>
+            <h2 class="tab">Статии</h2>
+          </div>
+
+          <!-- Swiper container -->
+          <div class="sliderIzbori swiper">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <div class="sliderCard">Видеа</div>
+              </div>
+              <div class="swiper-slide">
+                <div class="sliderCard">Упатства</div>
+              </div>
+              <div class="swiper-slide">
+                <div class="sliderCard">Статии</div>
+              </div>
+            </div>
+
+            <!-- Navigation -->
+            <div class="swiper-button-prev">
+              <img src="./starter-files/images/leftArrow.png" alt="" />
+            </div>
+            <div class="swiper-button-next">
+              <img src="./starter-files/images/rigthArrow.png" alt="" />
+            </div>
+
+            <!-- Pagination -->
+            <div class="swiper-pagination"></div>
+          </div>
+
+          <div class="filters">
+            <span class="filter" data-category="most-watched">Најгледани</span>
+            <span class="filter" data-category="actual">Актуелни</span>
+            <span class="filter" data-category="text">Текст</span>
+            <!-- <span class="filter" data-category="">Лорем ипсум</span> -->
+          </div>
+
+          <!-- ======  CONTAINER FOR INFOCARDS ====== -->
+          <div class="infoCardsContainer"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== MODAL FOR VIDEO ====== -->
+    <article id="videoSection" class="hide">
+      <div class="videoInner">
+        <div class="videoContent">
+          <!-- ====== VIDEO CONTENT ====== -->
+          <div class="videoHeader">
+            <h1 class="filmName"></h1>
+            <p class="filmDescription"></p>
+            <p class="datePublish">Објавено на</p>
+          </div>
+
+          <div class="filmImpressions">
+            <div class="filmComments">
+              <div class="filmInner"></div>
+            </div>
+          </div>
+        </div>
+        <!-- ====== VIDEO PLAYER ====== -->
+        <div class="videoPlayer"></div>
+      </div>
+    </article>
+
+    <!-- ====== USER PROFIL PAGE ====== -->
+    <section id="userProfil" class="">
+      <article class="userProfilContainer">
+        <div class="userHeader">
+          <h2>Профил</h2>
+        </div>
+        <div class="profileContent">
+          <div class="userImage">
+            <!-- HERE IS IMAGE FROM USER -->
+          </div>
+          <div class="userF">
+            <form id="userForma">
+              <div class="userCredentials">
+                <div>
+                  <label>Име и презиме / Корисничко име</label>
+                  <div class="changeDetailUser">
+                    <input type="text" name="userName" id="userName" />
+                  </div>
+                </div>
+                <div>
+                  <label>Email адреса</label>
+                  <div class="changeDetailUser">
+                    <input type="text" name="userEmail" id="userEmail" />
+                    <button class="changeBtn hide" id="saveEmail">
+                      Промени
+                    </button>
+                  </div>
+                </div>
+                <div>
+                  <label>Лозинка</label>
+                  <div class="changeDetailUser">
+                    <input
+                      type="password"
+                      name="userPass"
+                      id="userPass"
+                      placeholder="* * * * * * * *"
+                    />
+                  </div>
+                </div>
+              </div>
+              <div class="userBirth">
+                <div>
+                  <label>Година на раѓање</label>
+                  <div class="changeDetailUser">
+                    <input type="number" name="userBday" id="userBday" />
+                    <button class="changeBtn hide" id="saveBirth">
+                      Промени
+                    </button>
+                  </div>
+                </div>
+                <div>
+                  <label>Пол</label>
+                  <div class="changeDetailUser">
+                    <input type="text" name="userSex" id="userSex" />
+                  </div>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+        <div class="growTracker">
+          <div class="followYOurGrow">
+            <p>Следи го својот Safeblink напредок!</p>
+            <p>Моментално ниво: Лорем ипсум</p>
+          </div>
+          <div class="track">
+            <div class="trackLine"></div>
+          </div>
+        </div>
+        <div class="forUser">
+          <div class="forUserInner">
+            <img src="./starter-files/images/profileBadges/badge.png" alt="" />
+          </div>
+          <div class="forUserInner">
+            <img
+              src="./starter-files/images/profileBadges/badge (1).png"
+              alt=""
+            />
+          </div>
+          <div class="forUserInner">
+            <img
+              src="./starter-files/images/profileBadges/badge (2).png"
+              alt=""
+            />
+          </div>
+          <div class="forUserInner">
+            <img
+              src="./starter-files/images/profileBadges/badge (3).png"
+              alt=""
+            />
+          </div>
+          <div class="forUserInner">
+            <img
+              src="./starter-files/images/profileBadges/badge (4).png"
+              alt=""
+            />
+          </div>
+          <div class="forUserInner">
+            <img
+              src="./starter-files/images/profileBadges/badge (5).png"
+              alt=""
+            />
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- ====== KONTAKT PAGE -->
+    <section id="kontakt">
+      <div class="kontakt-container">
+        <div class="kontakt-inner">
+          <div class="kontakt-title">
+            <h1>Контакт</h1>
+          </div>
+
+          <div class="strucna-pomosh">
+            <h3 class="kontakt-h3">Побарај стручна помош</h3>
+            <div class="strucna-pomosh-container">
+              <div class="description">
+                <h4>Агенција за заштита на личните податоци</h4>
+                <p>
+                  Лорем ипсум е едноставен модел на текст кој се користел во
+                  печатарската индустрија. Лорем ипсум бил индустриски стандард
+                  кој се користел како модел уште пред 1500 години...
+                </p>
+              </div>
+              <div class="btn-container">
+                <button class="btn-kontakt">Линк</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="nevladini-container">
+            <h3 class="kontakt-h3">Невладини организации</h3>
+            <div class="nevladini-cards-wrapper"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== DISKUSII PAGE ====== -->
+    <section id="diskusii">
+      <div class="diskusiiContainer">
+        <div class="diskusiiInner">
+          <div class="diskusiiHeader">
+            <h1>Табла за дискусии</h1>
+          </div>
+
+          <div class="diskusiiContent">
+            <!-- FORM FOR ADD NEW DISCUSSION -->
+            <div class="discussionFormWrapper">
+              <form id="addDiscussionForm">
+                <textarea
+                  name="discussion"
+                  id="addDiscussion"
+                  placeholder="Сподели искуство"
+                  required
+                ></textarea>
+                <div class="disussionUser">
+                  <img src="./starter-files/images/ralis.JPG" alt="" />
+                  <p>Hristijan Ralevski</p>
+                </div>
+              </form>
+            </div>
+            <div class="discussionCardsContainer">
+              <!-- Rendered cards appear here -->
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="showBtnContainer">
+        <button class="showMoreCards">
+          <i class="fa-solid fa-plus"></i> Show More
+        </button>
+      </div>
+    </section>
+
+    <!-- ====== LOGIN PAGE ====== -->
+    <section id="loginPage">
+      <div class="loginContainer">
+        <div class="loginHead">
+          <h1>Придружи ни се</h1>
+        </div>
+        <div class="loginInner">
+          <div class="loginForm">
+            <h2>Заштитете ги сите вашите податоци</h2>
+            <div id="form">
+              <div class="browserAuth">
+                <a href="#"
+                  ><i class="fa-2x fa-brands fa-google"></i> Продолжи со Google
+                </a>
+                <a href="#"
+                  ><i class="fa-2x fa-brands fa-apple"></i>Продолжи со Аpple</a
+                >
+                <a href="#"
+                  ><i class="fa-2x fa-brands fa-tiktok"></i>Продолжи со
+                  TikTok</a
+                >
+              </div>
+              <div class="divider">
+                <span>или</span>
+              </div>
+              <div class="inputs">
+                <form id="formInputs">
+                  <div class="usernameWrapper">
+                    <label for="username">Корисничко име* </label>
+                    <div class="inputWrapperUser">
+                      <input
+                        type="text"
+                        name="username"
+                        id="username"
+                        placeholder="Username"
+                      />
+                    </div>
+                  </div>
+
+                  <div class="passEye">
+                    <label for="password" id="passLabel">Лозинка</label>
+                    <div class="inputWrapperPass">
+                      <input
+                        type="password"
+                        name="password"
+                        id="password"
+                        placeholder="Password"
+                      />
+                      <i class="fa-solid fa-eye-slash" id="eye"></i>
+                    </div>
+                  </div>
+                  <div class="checkInput">
+                    <article class="check">
+                      <input
+                        type="checkbox"
+                        id="check"
+                        name="check"
+                        value="Запомни ме"
+                      />
+                      <label for="check"> Запомни ме </label>
+                    </article>
+                    <div class="checkLink">
+                      <a href="#">Ја заборави лозинката?</a>
+                    </div>
+                  </div>
+
+                  <div class="formBtn">
+                    <button class="btn" type="submit">Најави се</button>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+          <div class="loginImage">
+            <img src="./starter-files/images/loginPicture.jpg" alt="" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== MODAL FOR SUCCESSFULLY LOGIN ====== -->
+    <article id="modalLogIn" class="hide">
+      <div class="modalInner">
+        <h3>Добредојде!</h3>
+        <p>Успешно креиран профил</p>
+        <a href="#">Продолжи кон Safeblink</a>
+      </div>
+    </article>
+
+    <footer>
+      <div class="container" id="footerContainer">
+        <article class="footer-contacts">
+          <div class="footer-inner">
+            <div class="footer-logo">
+              <img
+                src="./starter-files/images/logoWhite.png"
+                alt="footerLogo"
+              />
+            </div>
+
+            <p>International Foundation for Electoral Systems (IFES)</p>
+            <div class="phone">
+              <p><i class="fa-solid fa-phone"></i> +389-2-312-2288</p>
+              <p><i class="fa-regular fa-envelope"></i> ifes.nmk@ifes.org</p>
+            </div>
+          </div>
+        </article>
+        <article class="footer-information">
+          <div class="footer-inner">
+            <ul class="footer-list">
+              <li class="footerList-item"><a href="#">Информирај се</a></li>
+              <li class="footerList-item"><a href="#">Дискусии</a></li>
+              <li class="footerList-item">
+                <a href="#">Контакт - корисни линкови</a>
+              </li>
+            </ul>
+          </div>
+        </article>
+        <article class="footer-links">
+          <div class="footer-inner">
+            <div class="languages-footer">
+              <span class="span-mk">MK</span><span class="span-al">AL</span>
+            </div>
+
+            <div class="social-media">
+              <a href="#"
+                ><img src="./starter-files/images/facebook.png" alt="facebook"
+              /></a>
+              <a href="#">
+                <img src="./starter-files/images/instagram.png" alt="facebook"
+              /></a>
+              <a href="#">
+                <img src="./starter-files/images/youtube.png" alt="facebook"
+              /></a>
+              <a href="#">
+                <img src="./starter-files/images/tiktok.png" alt="facebook"
+              /></a>
+            </div>
+            <div class="rights">
+              <p>© All Rights Reserved. | safeblink.mk</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </footer>
+
+    <script src="./starter-files/scripts/script.js" type="module"></script>
+    <!-- ====== LINK FOR SWIPPER JS-->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  </body>
+</html>
